@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Moose</string>
+    <string name="accessibility_service_description">Moose monitors which app is in the foreground so it can enforce your block schedules and prompt you to complete tasks before opening a managed app. No content is ever read.</string>
+</resources>
